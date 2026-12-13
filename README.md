@@ -26,8 +26,8 @@ Le projet était prévu en binôme. **Je l'ai finalement réalisé entièrement 
 | 3. Incohérences | Statuts « Yolo », « Absurd » et « Alone » regroupés en « Single » | Modalités absurdes ou synonymes |
 | | Dates non corrigeables détectées puis supprimées | Évite de propager des erreurs |
 | 4. Enrichissement | Taille du foyer, revenu par personne, dépenses totales, panier moyen | Variables directement utiles à l'analyse |
-| 5. Doublons | Suppression | — |
-| 6. Fusion | Union des deux fichiers nettoyés **avec les mêmes règles** | Garantit que les deux fichiers restent comparables |
+| 5. Doublons | Suppression des doublons par ID (script A) | Évite de compter deux fois un même client |
+| 6. Export | Un fichier nettoyé par source (`*_cleaned.csv`) | Les deux fichiers suivent les mêmes règles de nettoyage, la fusion reste à faire |
 | 7. Traçabilité | **Journal horodaté** de chaque opération | Chaque modification est compréhensible même sans connaître le projet |
 
 ## 📂 Fichiers
