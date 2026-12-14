@@ -56,4 +56,4 @@ python nettoyage_fichier_client_B.py
 
 ---
 
-👤 **Jean-Cédric Lallé** · Étudiant en BUT Science des Données · [LinkedIn](https://www.linkedin.com/in/[ton-identifiant])
+👤 **Jean-Cédric Lallé** · Étudiant en BUT Science des Données · [LinkedIn](https://www.linkedin.com/in/jeancedricclement)
